@@ -1,0 +1,25 @@
+{
+  "title": "AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames（AGI 的三个词：智能的形式定义、参照系的声明与可交换性）",
+  "creators": [
+    {
+      "name": "Yu, Yugui",
+      "affiliation": "YYG Strategy Lab",
+      "orcid": "0009-0001-7217-4179"
+    }
+  ],
+  "description": "Definitions of AGI have long failed to converge, and the competing parties share one unexamined assumption: AGI is a single object, and the only problem is to find its correct definition. This paper gives up that assumption and deconstructs the abbreviation into nine questions that can be answered separately and can fail separately. Intelligence is a capability concept, generality a reference-frame concept, and the artificial an artifact concept; together they raise nine layers---capability, reference frame, implementation, maintenance, epistemic, performance, normative, institutional, self-reference---while mind and subjecthood, autonomy levels, hardware substrates, and decompositions of cognitive ability are not among them. Three results follow. (1) The formal definition of intelligence: intelligence is the capability characterization A(S, E) of a system relative to an environment class, and its form does not depend on the content of any reference frame; cultural relativism touches content and expression, not form, and the place of knowledge in the capability characterization is stated layer by layer. (2) The declaration of the reference frame: \"general\" is not a degree of intelligence but a coverage claim over a declared practice open set P, with a teacher-performance reference T as the standard of attainment; there are no reference-free measures of generality, only measures that leave their references unwritten. Seven current definitions are read layer by layer, the reading of generality as learning ability is answered, and the four operationalizations of generality are incompatible because they live on different layers. (3) Exchangeability: reference frames are replaceable in form; what is preserved is the relational form of the layers, what is not is their content. Thirteen types of inter-layer slides are catalogued. The Earthbound value is human practice---declared on two empirical and two normative grounds---and the paper closes with the nine-question form an AGI declaration must take and five falsification clauses. Bilingual preprint (Chinese and English).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": ["AGI", "artificial general intelligence", "capability concept", "reference frame", "practice open set", "teacher-performance reference", "exchangeability", "inter-layer slides", "falsification clauses", "human-referential fitting theory"],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yuyuguilab/agi-deconstruction",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
