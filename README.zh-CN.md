@@ -1,5 +1,7 @@
 [English](README.md) | **简体中文**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25000897.svg)](https://doi.org/10.5281/zenodo.25000897)
+
 # AGI 的三个词：智能的形式定义、参照系的声明与可交换性
 
 **余玉桂**（余玉桂战略研究室）
@@ -29,14 +31,17 @@ tectonic paper.tex      # 英文版
 
 ## 引用
 
-首次发布后此处补充 Zenodo DOI。
+余玉桂. *AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897)（concept DOI，解析到最新版本）
 
 ```bibtex
 @article{yu2026deconstruction,
   author  = {Yugui Yu},
   title   = {AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames},
   journal = {Zenodo},
-  year    = {2026}
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25000897},
+  url     = {https://doi.org/10.5281/zenodo.25000897}
 }
 ```
 

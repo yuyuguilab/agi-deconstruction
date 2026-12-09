@@ -1,5 +1,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25000897.svg)](https://doi.org/10.5281/zenodo.25000897)
+
 # AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames
 
 **Yugui Yu** (YYG Strategy Lab)
@@ -29,14 +31,17 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ## Cite
 
-A Zenodo DOI will be added here upon first release.
+Yugui Yu. *AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) (concept DOI; resolves to the latest version)
 
 ```bibtex
 @article{yu2026deconstruction,
   author  = {Yugui Yu},
   title   = {AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames},
   journal = {Zenodo},
-  year    = {2026}
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25000897},
+  url     = {https://doi.org/10.5281/zenodo.25000897}
 }
 ```
 
