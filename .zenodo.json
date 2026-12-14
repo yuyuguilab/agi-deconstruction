@@ -1,5 +1,5 @@
 {
-  "title": "AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames（AGI 的三个词：智能的形式定义、参照系的声明与可交换性）",
+  "title": "AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames",
   "creators": [
     {
       "name": "Yu, Yugui",
@@ -7,19 +7,120 @@
       "orcid": "0009-0001-7217-4179"
     }
   ],
-  "description": "Definitions of AGI have long failed to converge, and the competing parties share one unexamined assumption: AGI is a single object, and the only problem is to find its correct definition. This paper gives up that assumption and deconstructs the abbreviation into nine questions that can be answered separately and can fail separately. Intelligence is a capability concept, generality a reference-frame concept, and the artificial an artifact concept; together they raise nine layers---capability, reference frame, implementation, maintenance, epistemic, performance, normative, institutional, self-reference---while mind and subjecthood, autonomy levels, hardware substrates, and decompositions of cognitive ability are not among them. Three results follow. (1) The formal definition of intelligence: intelligence is the capability characterization A(S, E) of a system relative to an environment class, and its form does not depend on the content of any reference frame; cultural relativism touches content and expression, not form, and the place of knowledge in the capability characterization is stated layer by layer. (2) The declaration of the reference frame: \"general\" is not a degree of intelligence but a coverage claim over a declared practice open set P, with a teacher-performance reference T as the standard of attainment; there are no reference-free measures of generality, only measures that leave their references unwritten. Seven current definitions are read layer by layer, the reading of generality as learning ability is answered, and the four operationalizations of generality are incompatible because they live on different layers. (3) Exchangeability: reference frames are replaceable in form; what is preserved is the relational form of the layers, what is not is their content. Thirteen types of inter-layer slides are catalogued. The Earthbound value is human practice---declared on two empirical and two normative grounds---and the paper closes with the nine-question form an AGI declaration must take and five falsification clauses. Bilingual preprint (Chinese and English).",
+  "description": "Definitions of artificial general intelligence (AGI) have long failed to converge, and the competing parties share one unexamined assumption: AGI is a single object, and the only problem is to find its correct definition. This paper gives up that assumption. The abbreviation consists of three words of three concept types: intelligence is a capability concept, asking what a system can cover relative to an environment; generality is a reference-frame concept, asking relative to what; and the artificial is an artifact concept, asking by whom and for whom it was made. Together the three raise nine layers of questions that can be answered separately and can fail separately. On this basis the paper establishes three results. First, the formal definition of intelligence: intelligence is the capability characterization of a system relative to an environment class, and its form does not depend on the content of any reference frame; cultural relativism changes the content and the expression of the characterization, not its form, and knowledge is its reading on the content axis. Second, the declaration of the reference frame: “general” is not a degree of intelligence but a coverage claim, which must declare which practice open set it covers and whose performance serves as the standard of attainment; there is no measure of generality that requires no declared reference. The seven current definitions or measures each answer only one or a few of these layers; the reading that takes learning ability to be generality itself identifies one necessary condition without saying what is covered. Third, exchangeability: reference frames are replaceable in form; what is preserved under replacement is the relational form of the layers, while the normative and institutional layers are declared by each practice subject, so “human-referential” is not human chauvinism. On Earth the reference frame takes the value of human practice, because human practice is the source of the direction signal. An AGI declaration must answer nine questions layer by layer, and five falsification clauses state the failure conditions of these conclusions.",
   "access_right": "open",
   "license": "cc-by-4.0",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "language": "eng",
-  "keywords": ["AGI", "artificial general intelligence", "capability concept", "reference frame", "practice open set", "teacher-performance reference", "exchangeability", "inter-layer slides", "falsification clauses", "human-referential fitting theory"],
+  "keywords": [
+    "AGI",
+    "artificial general intelligence",
+    "AGI definitions",
+    "definition of intelligence",
+    "capability concept",
+    "reference frame",
+    "reference-frame declaration",
+    "coverage claim",
+    "practice open set",
+    "teacher-performance reference",
+    "exchangeability",
+    "inter-layer slides",
+    "universal intelligence",
+    "AGI declaration",
+    "falsification clauses",
+    "human practice",
+    "human-referential fitting theory",
+    "通用人工智能",
+    "智能定义",
+    "能力概念",
+    "参照系",
+    "实践开放集",
+    "教师绩效参照",
+    "可交换性",
+    "层间滑动",
+    "人类实践",
+    "人本拟合论"
+  ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/yuyuguilab/agi-deconstruction",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23391808",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23488465",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23969047",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24096361",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24744012",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23355929",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24384106",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24554632",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://yuyuguilab.github.io/",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "additional_descriptions": [
+    {
+      "description": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf), licensed CC BY 4.0; the two editions are parallel translations. Author contact: they4897@gmail.com. The paper is part of the human-referential fitting theory program (concept DOI 10.5281/zenodo.23391808). The deconstruction raises nine separately answerable layers, closes with the nine-question form an AGI declaration must take (Section 7) and five falsification clauses (Section 9). Companion papers are cited with their concept DOIs.",
+      "type": {
+        "id": "notes"
+      }
+    },
+    {
+      "description": "通用人工智能（AGI）的定义长期不收敛，竞争各方共享一个未经检验的假定：AGI 是一个单一的对象，问题只在于找到它的正确定义。本文放弃这一假定。它的缩写由三个词构成，分属三种概念：智能是能力概念，问系统相对于环境能覆盖什么；通用是参照系概念，问相对于什么而言；人工是造物概念，问它由谁造、为谁造。三者合计提出九层可以分别回答、也可以分别失效的问题。在此基础上本文确立三项结果。第一，智能的形式定义：智能是系统相对于环境类的能力刻画，其形式不依赖任何参照系的内容，文化相对主义改变的是内容与表达，不是形式；知识是这一刻画在内容上的读数。第二，参照系的声明：“通用”不是智能程度的高低，而是一个覆盖主张，必须声明覆盖哪一个实践开放集、以谁的绩效为达标标准；不存在无须声明参照的通用性度量。现行的七种定义或度量各自只回答其中一层或几层；把学习能力当作通用本身的读法，指出了必要条件，却没有说明覆盖的是什么。第三，可交换性：参照系在形式上可以替换，替换时保持的是各层的关系形式，规范与制度两层则由各实践主体自行声明，“人本”因此不是人类沙文主义。在地球上，参照系取值为人类实践，根据在于人类实践是方向信号的源头。一份 AGI 声明须逐层回答九个问题，五条证伪条款给出这些结论的失效条件。",
+      "type": {
+        "id": "abstract"
+      },
+      "lang": {
+        "id": "zho"
+      }
+    }
+  ],
+  "additional_titles": [
+    {
+      "title": "AGI 的三个词：智能的形式定义、参照系的声明与可交换性",
+      "lang": {
+        "id": "zho"
+      },
+      "type": {
+        "id": "translated-title"
+      }
     }
   ]
 }
