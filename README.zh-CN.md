@@ -31,7 +31,7 @@ tectonic paper.tex      # 英文版
 
 ## 引用
 
-余玉桂. *AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames*. Zenodo, v1.0.1. doi:[10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897)（concept DOI，解析到最新版本）
+余玉桂. *AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames*. Zenodo, v1.0.2. doi:[10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897)（concept DOI，解析到最新版本）
 
 ```bibtex
 @article{yu2026deconstruction,
@@ -39,7 +39,7 @@ tectonic paper.tex      # 英文版
   title   = {AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames},
   journal = {Zenodo},
   year    = {2026},
-  version = {v1.0.1},
+  version = {v1.0.2},
   doi     = {10.5281/zenodo.25000897},
   url     = {https://doi.org/10.5281/zenodo.25000897}
 }
